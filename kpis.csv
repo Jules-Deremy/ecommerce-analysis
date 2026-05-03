@@ -1,0 +1,11 @@
+KPI,Valeur
+revenue_brut,10304058.62
+revenue_net,9586875.41
+nb_commandes,19781.0
+nb_clients,4334.0
+nb_produits,3917.0
+nb_pays,38.0
+panier_moyen,520.91
+panier_median,302.74
+taux_retour_lignes,1.96
+taux_retour_revenue,6.96
